@@ -1,0 +1,212 @@
+{
+  "boxes": {
+    "A": {
+      "fw": "new",
+      "cap": [
+        "pair",
+        "stage"
+      ]
+    },
+    "B": {
+      "fw": "new",
+      "cap": [
+        "pair",
+        "stage"
+      ]
+    },
+    "C": {
+      "fw": "old",
+      "cap": [
+        "single"
+      ]
+    }
+  },
+  "stands": {
+    "AB": [
+      "A",
+      "B"
+    ],
+    "C": [
+      "C"
+    ]
+  },
+  "profiles": {
+    "p1": {
+      "lanes": [
+        2,
+        1
+      ],
+      "card": "c1"
+    },
+    "p2": {
+      "lanes": [
+        1,
+        2
+      ],
+      "card": "c2"
+    }
+  },
+  "history": [
+    [
+      "adopted",
+      "A",
+      "p1",
+      "new"
+    ],
+    [
+      "adopted",
+      "B",
+      "p1",
+      "new"
+    ],
+    [
+      "screenShown",
+      "A",
+      "c1"
+    ],
+    [
+      "screenShown",
+      "B",
+      "c1"
+    ],
+    [
+      "enterSeen",
+      "g1",
+      "AB",
+      "p1"
+    ],
+    [
+      "stageAck",
+      "A",
+      "p2"
+    ],
+    [
+      "fallback",
+      "B",
+      "old"
+    ],
+    [
+      "photo",
+      "B",
+      [
+        2,
+        1
+      ],
+      3
+    ]
+  ],
+  "inputs": {
+    "need": [
+      "request",
+      "g2",
+      "pair",
+      "p2",
+      "AB"
+    ],
+    "independent": [
+      "request",
+      "g3",
+      "single",
+      "p1",
+      "C"
+    ],
+    "close": [
+      "exitSeen",
+      "g1",
+      "AB"
+    ],
+    "restore": [
+      [
+        "adopted",
+        "A",
+        "p2",
+        "new"
+      ],
+      [
+        "restore",
+        "B",
+        "new"
+      ],
+      [
+        "adopted",
+        "B",
+        "p2",
+        "new"
+      ],
+      [
+        "screenShown",
+        "A",
+        "c2"
+      ],
+      [
+        "screenShown",
+        "B",
+        "c2"
+      ],
+      [
+        "photo",
+        "A",
+        [
+          1,
+          2
+        ],
+        7
+      ],
+      [
+        "photo",
+        "B",
+        [
+          1,
+          2
+        ],
+        7
+      ]
+    ],
+    "take": [
+      "enterSeen",
+      "g2",
+      "AB",
+      "p2"
+    ],
+    "independentActual": [
+      [
+        "adopted",
+        "C",
+        "p1",
+        "old"
+      ],
+      [
+        "screenShown",
+        "C",
+        "c1"
+      ],
+      [
+        "photo",
+        "C",
+        [
+          2,
+          1
+        ],
+        7
+      ]
+    ]
+  },
+  "control": {
+    "wrongTotal": [
+      2,
+      1
+    ],
+    "late": [
+      "adopted",
+      "B",
+      "p2",
+      "old"
+    ]
+  },
+  "stableLanes": {
+    "C": [
+      2,
+      1
+    ]
+  }
+}
