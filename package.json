@@ -1,12 +1,14 @@
 {
   "name": "optical-demo-profile-fallback",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "engines": {
     "node": "22.x"
   },
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "demo": "node demo.mjs",
+    "inspect": "node inspect-inputs.mjs"
   }
 }
